@@ -19,7 +19,7 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirement.txt
       - name: Run test
-        run: pytest
+        run: python -m pytest test.py -v --tb=long
   build-and-publish:
     needs: build-and-test
     runs-on: ubuntu-latest
